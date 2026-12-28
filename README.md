@@ -17,22 +17,6 @@ I think big, then do the work to make it real.
 - **Media head** for my college media committee and for a national-level hackathon
 - **Product design internship** at a startup, plus freelance work
 
-## 🚀 Featured projects
-
-### Fixpoint App
-
-An app I designed end to end during my internship.
-
-- **300+ screens**, taken from research through to the final design
-- **My role:** research, UX and UI design (development was handled separately)
-
-### PrepTalk.AI
-
-An AI mock interview platform for students.
-
-- **[Version 1](https://github.com/DesignByShivam/PrepTalk-AI-v1):** a college team project that turns your resume into a live voice interview with feedback.
-- **[Version 2](https://github.com/DesignByShivam/PrepTalk.AI_v2)** (in progress): a fresh start built on one lesson from v1. Students often have the skills but struggle to explain their own work, so v2 helps them practise exactly that.
-
 ## 🎨 What I do
 
 - **Design:** Product design · UX research · UI design · Creative thinking
