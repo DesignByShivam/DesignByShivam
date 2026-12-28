@@ -17,14 +17,16 @@ I think big, then do the work to make it real.
 - **Media head** for my college media committee and for a national-level hackathon
 - **Product design internship** at a startup, plus freelance work
 
-## 🎨 What I do
+## 💻 Tech Stack
 
-- **Design:** Product design · UX research · UI design · Creative thinking
-- **AI in design:** Prompt engineering · AI agents in my design workflow
-- **Build:** Front-end development
+### 🎨 Design
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Product Design](https://img.shields.io/badge/Product%20Design-7C3AED?style=for-the-badge) ![UX Research](https://img.shields.io/badge/UX%20Research-0F766E?style=for-the-badge) ![UI Design](https://img.shields.io/badge/UI%20Design-BE185D?style=for-the-badge)
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+### 🤖 AI in Design
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-1D4ED8?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI%20Agents-4338CA?style=for-the-badge)
+
+### ⚙️ Development
+![Frontend Development](https://img.shields.io/badge/Frontend%20Development-334155?style=for-the-badge)
 
 ## 🌐 Let's connect
 
