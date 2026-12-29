@@ -1,6 +1,6 @@
 # Hi, I'm Shivam Pandey 👋
 
-### Product & Creative Designer | 15+ Hackathons | 25+ Projects
+### Creative & Product Designer | 15+ Hackathons | 25+ Projects
 
 I'm a product designer with 4 years of hands-on design practice. I started in 2022, in my first year of college, and have kept designing since: 25+ projects, a startup internship and freelance work.
 
